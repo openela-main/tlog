@@ -1,6 +1,6 @@
 Name:       tlog
-Version:    13
-Release:    2%{?dist}
+Version:    14
+Release:    1%{?dist}
 Summary:    Terminal I/O logger
 
 License:    GPLv2+
@@ -108,6 +108,10 @@ rm -r %{buildroot}/usr/include/%{name}
 /sbin/ldconfig
 
 %changelog
+* Wed Feb 07 2024 Justin Stephenson <jstephen@redhat.com> - 14-1
+- Release v14
+- configure: correctly handle systemd versions before 245
+
 * Mon Apr 17 2023 Justin Stephenson <jstephen@redhat.com> - 13-1
 - Update the Fedora license
 - MAN: Add missing comma in tlog-rec-session.conf
